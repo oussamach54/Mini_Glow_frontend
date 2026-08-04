@@ -173,10 +173,15 @@ export default function ProductCreatePage() {
           </Form.Label>
           <Form.Control
             required
+            as="textarea"
+            rows={4}
             value={description}
             placeholder="product description"
             onChange={(e) => setDescription(e.target.value)}
           />
+          <small className="text-muted">
+            Collez uniquement la description du produit ici.
+          </small>
         </Form.Group>
 
         <Form.Group controlId="brand">

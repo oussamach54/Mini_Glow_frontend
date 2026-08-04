@@ -245,7 +245,15 @@ export default function ProductUpdatePage({ match }) {
             <Form.Label>
               <b>Product Description</b>
             </Form.Label>
-            <Form.Control value={description} onChange={(e) => setDescription(e.target.value)} />
+            <Form.Control
+              as="textarea"
+              rows={4}
+              value={description}
+              onChange={(e) => setDescription(e.target.value)}
+            />
+            <small className="text-muted">
+              Collez uniquement la description du produit ici.
+            </small>
           </Form.Group>
 
           <Form.Group controlId="brand">
