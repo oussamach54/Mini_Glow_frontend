@@ -88,7 +88,6 @@ export function clearTokens() {
 const api = axios.create({
   // ✅ Always exactly one "/api"
   baseURL: `${API_ORIGIN}/api`,
-  timeout: 20000,
 });
 
 /** Attach JWT automatically if present */
